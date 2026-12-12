@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+out/
+!out/.gitkeep
+官方原卡/
+新素材/
+.venv/
+*.npy
+
+# 卡图采集产物
+采集卡图/
+progress.json
+tools/cardscraper/src/__pycache__/
+
+# 打包
+build/
+dist/
+*.spec
+
+# 打包产物（走 Release 上传，不进仓库）
+*.exe
+卡图采集.exe
+
+# 运行时日志
+启动失败.txt
+selftest.log
